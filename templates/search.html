@@ -1,1 +1,34 @@
 
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Search Books - Smart Library</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<header>
+    <h1>📚 SMART LIBRARY</h1>
+    <p>Search Your Favourite Books</p>
+</header>
+
+<nav>
+    <a href="/">Home</a>
+    <a href="/search">Search Books</a>
+</nav>
+
+<main>
+    <h2>Search Books</h2>
+
+    <div class="search-box">
+        <input type="text" id="searchInput" placeholder="Enter book name or author">
+        <button onclick="searchBooks()">Search</button>
+    </div>
+
+    <div id="searchResults"></div>
+</main>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
+
