@@ -1,1 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Smart Library</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<header>
+    <h1>📚 SMART LIBRARY</h1>
+    <p>Your Digital Library Management System</p>
+</header>
+
+<nav>
+    <a href="/">🏠 Dashboard</a>
+    <a href="/">➕ Add Book</a>
+    <a href="/view">📚 View Books</a>
+    <a href="/search">🔍 Search Books</a>
+</nav>
+
+<main>
+    <h2>Welcome to Smart Library</h2>
+  
+<div class="dashboard-cards">
+
+    <div class="stat-card">
+        <h3>Total Books</h3>
+        <p id="totalBooks">0</p>
+    </div>
+
+    <div class="stat-card">
+        <h3>Available Books</h3>
+        <p id="availableBooks">0</p>
+    </div>
+
+    <div class="stat-card">
+        <h3>Issued Books</h3>
+        <p id="issuedBooks">0</p>
+    </div>
+
+</div>
+  
+    <p>Manage and explore your library books easily.</p>
+
+    <section class="form-box">
+        <h2>Add New Book</h2>
+
+        <form id="bookForm">
+            <input type="text" id="book_name" placeholder="Book Name" required>
+            <input type="text" id="author_name" placeholder="Author Name" required>
+            <input type="text" id="isbn_number" placeholder="ISBN Number">
+            <input type="text" id="category" placeholder="Category">
+
+            <select id="book_condition">
+                <option value="New">New</option>
+                <option value="Good">Good</option>
+                <option value="Damaged">Damaged</option>
+            </select>
+
+            <select id="availability">
+                <option value="Available">Available</option>
+                <option value="Issued">Issued</option>
+            </select>
+
+            <label>Issue Date</label>
+            <input type="date" id="issue_date">
+
+            <label>Return Date</label>
+            <input type="date" id="return_date">
+
+            <textarea id="description" placeholder="Book Description"></textarea>
+
+            <button type="submit">Save Book</button>
+        </form>
+
+        <p id="message"></p>
+    </section>
+</main>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
 
