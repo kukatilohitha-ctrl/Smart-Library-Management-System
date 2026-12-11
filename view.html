@@ -1,0 +1,29 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>View Books - Smart Library</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<header>
+    <h1>📚 SMART LIBRARY</h1>
+    <p>All Saved Books</p>
+</header>
+
+<nav>
+    <a href="/">Home</a>
+    <a href="/search">Search Books</a>
+    <a href="/view">View Books</a>
+</nav>
+
+<main>
+    <h2>Library Book Collection</h2>
+
+    <div id="allBooks"></div>
+</main>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
